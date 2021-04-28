@@ -1,0 +1,1 @@
+# Utiliser un serveur SMTP de mock
